@@ -95,7 +95,7 @@
   .vote-inner{border-radius:26px;background:#fff;color:#111;padding:22px 18px 6px}
   .vote-inner h2{color:var(--ink);text-align:center;margin-bottom:4px}
   .vote-inner .desc{color:#555;text-align:center;margin-bottom:8px}
-  .vote-inner iframe{width:100%;border:0;min-height:900px}
+  .vote-inner iframe{width:100%;border:0;min-height:520px}
   .fallback{text-align:center;font-size:14px;color:var(--muted);margin-top:14px}
   .fallback a{color:var(--gold)}
 
@@ -304,7 +304,8 @@
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
   // Cache le bouton flottant quand on est sur le vote
   var fl=document.getElementById('float'),vote=document.getElementById('vote');
-  new IntersectionObserver(function(es){fl.classList.toggle('hide',es[0].isIntersecting)},{threshold:0}).observe(vote);
+  function upd(){fl.classList.toggle('hide',vote.getBoundingClientRect().top<innerHeight)}
+  addEventListener('scroll',upd,{passive:true});upd();
 </script>
 </body>
 </html>
