@@ -128,7 +128,7 @@
   <div class="brands">
     <img class="spote" src="img/spote-mark.png" alt="Spote">
     <span class="x">×</span>
-    <img class="upfast" src="img/upfast-blanc.png" alt="Upfast">
+    <img class="upfast" src="img/upfast-logo.png" alt="Upfast">
   </div>
   <div class="kicker">🚨 Save the date</div>
   <h1><span class="g">Soirée<br>de départ</span></h1>
@@ -285,7 +285,7 @@
   <div class="collab">
     <img class="spote" src="img/spote-mark.png" alt="Spote">
     <span class="x">×</span>
-    <img class="upfast" src="img/upfast-blanc.png" alt="Upfast">
+    <img class="upfast" src="img/upfast-logo.png" alt="Upfast">
   </div>
   <p class="claim">📍 Les lieux qui vous ont été proposés ont été calculés par Spote</p>
   <p class="credits">Photos : <a href="https://www.privateaser.com/lieu/175-copaintes">Privateaser</a>, <a href="https://www.sortiraparis.com/">Sortir à Paris</a>, <a href="https://www.lacasbah.paris/">La Casbah</a>, Google Maps. Photos et horaires à confirmer auprès des lieux</p>
@@ -304,7 +304,7 @@
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
   // Cache le bouton flottant quand on est sur le vote
   var fl=document.getElementById('float'),vote=document.getElementById('vote');
-  new IntersectionObserver(function(es){fl.classList.toggle('hide',es[0].isIntersecting)},{threshold:.05}).observe(vote);
+  new IntersectionObserver(function(es){fl.classList.toggle('hide',es[0].isIntersecting)},{threshold:0}).observe(vote);
 </script>
 </body>
 </html>
