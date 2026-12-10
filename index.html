@@ -8,16 +8,17 @@
 <meta property="og:title" content="🍻 Soirée de départ : Valentin, « Adrien » & Clément">
 <meta property="og:description" content="Le déroulé de la soirée. Rien n'est figé : vote pour chaque étape !">
 <meta property="og:image" content="https://klempollo.github.io/soiree-depart/img/grossecaisse.jpg">
-<meta name="theme-color" content="#1a0b4d">
+<meta name="theme-color" content="#01142e">
 <link rel="icon" href="img/spote-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --blue:#3414dc; --violet:#7b2ff7; --pink:#ff3d8b; --orange:#ff8a3d; --gold:#ffc24b;
-    --ink:#0b0618; --text:#fff; --muted:rgba(255,255,255,.72);
+    /* Upfast (dominante) */ --blue:#3414dc; --blue2:#2503de; --navy:#01142e; --sky:#2ea3f2; --gold:#fed73a;
+    /* Spote (touche) */ --orange:#ff5722; --violet:#3414dc; --pink:#ff5722;
+    --ink:#01142e; --text:#fff; --muted:rgba(255,255,255,.72);
     --glass:rgba(255,255,255,.08); --glass-line:rgba(255,255,255,.16);
-    --grad:linear-gradient(120deg,var(--blue) 0%,var(--violet) 35%,var(--pink) 70%,var(--orange) 100%);
+    --grad:linear-gradient(120deg,var(--blue2) 0%,var(--blue) 55%,#6a2bc9 80%,var(--orange) 100%);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -28,8 +29,8 @@
   .bg{position:fixed;inset:0;z-index:-1;background:var(--ink);overflow:hidden}
   .bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 18s ease-in-out infinite alternate}
   .bg i:nth-child(1){width:60vmax;height:60vmax;background:var(--blue);top:-20vmax;left:-15vmax}
-  .bg i:nth-child(2){width:50vmax;height:50vmax;background:var(--pink);bottom:-20vmax;right:-15vmax;animation-delay:-6s}
-  .bg i:nth-child(3){width:35vmax;height:35vmax;background:var(--violet);top:40%;left:40%;animation-delay:-12s;opacity:.4}
+  .bg i:nth-child(2){width:38vmax;height:38vmax;background:var(--orange);opacity:.35;bottom:-20vmax;right:-15vmax;animation-delay:-6s}
+  .bg i:nth-child(3){width:45vmax;height:45vmax;background:var(--sky);top:35%;left:35%;animation-delay:-12s;opacity:.25}
   @keyframes float{to{transform:translate(8vmax,6vmax) scale(1.15)}}
   @media (prefers-reduced-motion:reduce){.bg i{animation:none}}
 
@@ -43,12 +44,12 @@
   .brands .x{opacity:.7;font-weight:300;font-size:20px}
   .kicker{margin-top:36px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
   h1{font-size:clamp(40px,10vw,76px);line-height:.98;font-weight:900;letter-spacing:-.04em;margin:12px 0 18px}
-  h1 .g{background:linear-gradient(90deg,#fff 0%,var(--gold) 40%,var(--orange) 70%,var(--pink) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h1 .g{background:linear-gradient(90deg,#fff 0%,#fff 35%,var(--gold) 70%,var(--orange) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
   .names{font-size:clamp(18px,4.5vw,24px);font-weight:600;margin:0}
   .sub{color:var(--muted);max-width:520px;margin:14px auto 0}
   .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
   .chip{padding:8px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-line);font-size:14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-  .cta{display:inline-flex;align-items:center;gap:8px;margin-top:28px;padding:16px 28px;border-radius:999px;background:#fff;color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 12px 40px rgba(255,61,139,.45);transition:transform .15s}
+  .cta{display:inline-flex;align-items:center;gap:8px;margin-top:28px;padding:16px 28px;border-radius:999px;background:#fff;color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 12px 40px rgba(52,20,220,.6);transition:transform .15s}
   .cta:hover{transform:translateY(-2px)}
   .scroll{position:absolute;bottom:10px;font-size:13px;color:var(--muted);animation:bob 1.8s ease-in-out infinite}
   @keyframes bob{50%{transform:translateY(6px)}}
@@ -56,7 +57,7 @@
   /* ÉTAPES */
   .step{margin-top:72px}
   .step-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:20px}
-  .num{flex:none;width:52px;height:52px;border-radius:16px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;box-shadow:0 8px 30px rgba(123,47,247,.5)}
+  .num{flex:none;width:52px;height:52px;border-radius:16px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;box-shadow:0 8px 30px rgba(52,20,220,.6)}
   .time{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
   h2{margin:2px 0 4px;font-size:clamp(26px,6vw,34px);line-height:1.1;letter-spacing:-.02em;font-weight:900}
   .desc{color:var(--muted);margin:0}
@@ -73,13 +74,13 @@
   .card:hover{transform:translateY(-4px)}
   .card img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
   .card:hover img.photo{transform:scale(1.06)}
-  .card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,6,24,0) 20%,rgba(11,6,24,.6) 55%,rgba(11,6,24,.95) 100%)}
+  .card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(1,20,46,0) 20%,rgba(1,20,46,.6) 55%,rgba(1,20,46,.95) 100%)}
   .card.pick{border:2px solid transparent;background:var(--grad) border-box}
   .card .body{padding:18px}
   .card h3{margin:0;font-size:22px;font-weight:900;letter-spacing:-.01em;line-height:1.15}
   .card p{margin:6px 0 12px;font-size:14px;color:var(--muted)}
   .badge{position:absolute;top:14px;left:14px;padding:6px 12px;border-radius:999px;background:#fff;color:var(--ink);font-size:12px;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.3)}
-  .genre{position:absolute;top:14px;right:14px;padding:5px 10px;border-radius:999px;background:rgba(11,6,24,.55);border:1px solid var(--glass-line);font-size:12px;font-weight:600;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .genre{position:absolute;top:14px;right:14px;padding:5px 10px;border-radius:999px;background:rgba(1,20,46,.55);border:1px solid var(--glass-line);font-size:12px;font-weight:600;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
   .links{display:flex;gap:8px;flex-wrap:wrap}
   .links a{font-size:13px;font-weight:600;color:#fff;text-decoration:none;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid var(--glass-line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
   .links a:hover{background:#fff;color:var(--ink)}
@@ -111,7 +112,7 @@
 
   /* bouton flottant */
   .float{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10;
-    padding:14px 26px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 12px 40px rgba(123,47,247,.6);white-space:nowrap;transition:opacity .3s}
+    padding:14px 26px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 12px 40px rgba(52,20,220,.7);white-space:nowrap;transition:opacity .3s}
   .float.hide{opacity:0;pointer-events:none}
 
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
@@ -126,9 +127,9 @@
 
 <section class="hero">
   <div class="brands">
-    <img class="spote" src="img/spote-mark.png" alt="Spote">
-    <span class="x">×</span>
     <img class="upfast" src="img/upfast-logo.png" alt="Upfast">
+    <span class="x">×</span>
+    <img class="spote" src="img/spote-mark.png" alt="Spote">
   </div>
   <div class="kicker">🚨 Save the date</div>
   <h1><span class="g">Soirée<br>de départ</span></h1>
@@ -283,9 +284,9 @@
 
 <footer class="reveal">
   <div class="collab">
-    <img class="spote" src="img/spote-mark.png" alt="Spote">
-    <span class="x">×</span>
     <img class="upfast" src="img/upfast-logo.png" alt="Upfast">
+    <span class="x">×</span>
+    <img class="spote" src="img/spote-mark.png" alt="Spote">
   </div>
   <p class="claim">📍 Les lieux qui vous ont été proposés ont été calculés par Spote</p>
   <p class="credits">Photos : <a href="https://www.privateaser.com/lieu/175-copaintes">Privateaser</a>, <a href="https://www.sortiraparis.com/">Sortir à Paris</a>, <a href="https://www.lacasbah.paris/">La Casbah</a>, Google Maps. Photos et horaires à confirmer auprès des lieux</p>
