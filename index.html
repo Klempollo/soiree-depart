@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soirée de départ 🍻</title>
+<meta name="description" content="Le déroulé de la soirée de départ de Valentin, « Adrien » et Clément. Vote pour chaque étape !">
+<meta property="og:title" content="🍻 Soirée de départ : Valentin, « Adrien » & Clément">
+<meta property="og:description" content="Le déroulé de la soirée. Rien n'est figé : vote pour chaque étape !">
+<link rel="icon" href="spote.png">
+<style>
+  :root{
+    --bg:#0d0b10; --card:#18151d; --line:#2a2531; --text:#f4f1f7; --muted:#a69fb0;
+    --accent:#ffb02e; --accent2:#ff5f6d; --ok:#4ade80;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:680px;margin:0 auto;padding:40px 16px 64px}
+  header{text-align:center;margin-bottom:36px}
+  .emoji{font-size:48px;line-height:1}
+  h1{font-size:30px;line-height:1.2;margin:12px 0 8px;letter-spacing:-.02em}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);margin:0 auto;max-width:520px}
+  .pill{display:inline-block;margin-top:16px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--muted)}
+  .pill b{color:var(--accent)}
+  .bday{margin:20px auto 0;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;color:var(--muted)}
+  .bday b{color:var(--text)}
+
+  .step{position:relative;padding-left:44px;margin-bottom:32px}
+  .step:before{content:"";position:absolute;left:15px;top:36px;bottom:-32px;width:2px;background:var(--line)}
+  .step:last-of-type:before{display:none}
+  .num{position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));color:#140d00;font-weight:800;
+    display:flex;align-items:center;justify-content:center}
+  .time{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+  h2{margin:2px 0 6px;font-size:21px}
+  .desc{color:var(--muted);margin:0 0 14px}
+  .opts{display:grid;gap:10px}
+  .opt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .opt.top{border-color:var(--accent)}
+  .opt-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .opt h3{margin:0;font-size:17px}
+  .tag{font-size:12px;font-weight:700;color:#140d00;background:var(--accent);border-radius:999px;padding:2px 10px;white-space:nowrap}
+  .opt p{margin:4px 0 10px;color:var(--muted);font-size:14px}
+  .links{display:flex;gap:8px;flex-wrap:wrap}
+  .links a{font-size:13px;color:var(--text);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  .vote-btn{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:var(--accent);text-decoration:none}
+
+  #vote{margin-top:44px}
+  #vote h2{font-size:24px;text-align:center}
+  #vote .desc{text-align:center}
+  .form{background:#fff;border-radius:18px;padding:16px 16px 4px;color:#111}
+  .form iframe{width:100%;border:0;min-height:900px}
+
+  footer{margin-top:56px;text-align:center}
+  .collab{display:inline-flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 22px}
+  .collab img{width:48px;height:48px;border-radius:12px}
+  .x{color:var(--muted);font-size:22px}
+  .upfast{font-weight:900;font-size:24px;letter-spacing:-.03em}
+  .upfast i{font-style:normal;color:var(--accent)}
+  .spote{font-weight:800;font-size:22px}
+  footer p{color:var(--muted);font-size:13px;margin:12px auto 0;max-width:420px}
+  @media (max-width:480px){h1{font-size:25px}.step{padding-left:40px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="emoji">🚨🍻</div>
+  <h1>Soirée de départ<br><span>Valentin, « Adrien » &amp; Clément</span></h1>
+  <p class="sub">On fête leur départ comme il se doit. Voici le programme prévisionnel, susceptible d'évoluer selon l'ambiance</p>
+  <div class="pill">Rien n'est figé : <b>vote pour chaque étape</b> 👇</div>
+  <div class="bday">🎂 On en profite aussi pour l'anniversaire de <b>Pierre à minuit</b>, et celui de <b>Ben</b> (le 12 décembre)</div>
+</header>
+
+<section class="step">
+  <div class="num">1</div>
+  <div class="time">18h → 20h · Au bureau</div>
+  <h2>Apéro de lancement</h2>
+  <p class="desc">Boissons, discours officiels et distribution de vannes en règle</p>
+  <a class="vote-btn" href="#vote">Tu viens ? Dis-le ici →</a>
+</section>
+
+<section class="step">
+  <div class="num">2</div>
+  <div class="time">20h → 22h et + · Premier bar</div>
+  <h2>On bouge ! Quel bar ?</h2>
+  <p class="desc">Trois options à voter</p>
+  <div class="opts">
+    <div class="opt top">
+      <div class="opt-head"><h3>Copaintes</h3><span class="tag">Clément vote 🙋</span></div>
+      <p>Bar festif, boules à facettes et néons · 2 rue d'Hauteville, Paris 10e</p>
+      <div class="links">
+        <a href="https://www.google.com/maps/search/?api=1&query=Copaintes+2+Rue+d%27Hauteville+75010+Paris" target="_blank" rel="noopener">📍 Itinéraire</a>
+        <a href="https://www.privateaser.com/lieu/175-copaintes" target="_blank" rel="noopener">ℹ️ Le lieu</a>
+      </div>
+    </div>
+    <div class="opt">
+      <div class="opt-head"><h3>La Grosse Caisse</h3></div>
+      <p>Bar dansant, piste tous les soirs · 160 rue Montmartre, Paris 2e</p>
+      <div class="links">
+        <a href="https://www.google.com/maps/search/?api=1&query=La+Grosse+Caisse+160+Rue+Montmartre+75002+Paris" target="_blank" rel="noopener">📍 Itinéraire</a>
+        <a href="https://www.schlouk-map.com/fr/places/la-grosse-caisse" target="_blank" rel="noopener">ℹ️ Le lieu</a>
+      </div>
+    </div>
+    <div class="opt">
+      <div class="opt-head"><h3>Le N'Importe Quoi</h3></div>
+      <p>Bar à cocktails avec cave voûtée · 16 rue du Roule, Paris 1er</p>
+      <div class="links">
+        <a href="https://www.google.com/maps/search/?api=1&query=Le+N%27Importe+Quoi+16+Rue+du+Roule+75001+Paris" target="_blank" rel="noopener">📍 Itinéraire</a>
+        <a href="https://www.schlouk-map.com/fr/places/le-nimporte-quoi" target="_blank" rel="noopener">ℹ️ Le lieu</a>
+      </div>
+    </div>
+  </div>
+  <a class="vote-btn" href="#vote">Je vote pour mon bar →</a>
+</section>
+
+<section class="step">
+  <div class="num">3</div>
+  <div class="time">22h / minuit · La suite</div>
+  <h2>Point d'étape !</h2>
+  <p class="desc">Soit on prolonge au même endroit, soit on file en soirée</p>
+  <div class="opts">
+    <div class="opt">
+      <div class="opt-head"><h3>On prolonge au même bar</h3></div>
+      <p>On ne bouge plus, on profite</p>
+    </div>
+    <div class="opt top">
+      <div class="opt-head"><h3>La Casbah · Vintage clubbing w/ Romdito</h3><span class="tag">Clément vote 🙋</span></div>
+      <p>Club, disco et électro · 20 rue de la Forge Royale, Paris 11e</p>
+      <div class="links">
+        <a href="https://www.lacasbah.paris/" target="_blank" rel="noopener">🌐 Site</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=La+Casbah+20+Rue+de+la+Forge+Royale+75011+Paris" target="_blank" rel="noopener">📍 Itinéraire</a>
+      </div>
+    </div>
+    <div class="opt">
+      <div class="opt-head"><h3>Happy Shots Party</h3></div>
+      <p>Au O'Chupito, shots en happy hour, DJ en cave · 46 rue des Lombards, Paris 1er</p>
+      <div class="links">
+        <a href="https://www.google.com/maps/search/?api=1&query=O%27Chupito+46+Rue+des+Lombards+75001+Paris" target="_blank" rel="noopener">📍 Itinéraire</a>
+        <a href="https://www.sortiraparis.com/en/where-to-eat-in-paris/bars-cafes/articles/208042-o-chupito-the-500-shot-bar-in-paris" target="_blank" rel="noopener">ℹ️ Le lieu</a>
+      </div>
+    </div>
+    <div class="opt">
+      <div class="opt-head"><h3>California Avenue · Dancehall BIG Party</h3></div>
+      <p>Reggae / Dub / Dancehall · 33 bis rue des Lombards, Paris 1er</p>
+      <div class="links">
+        <a href="https://www.google.com/maps/search/?api=1&query=California+Avenue+33+bis+Rue+des+Lombards+75001+Paris" target="_blank" rel="noopener">📍 Itinéraire</a>
+      </div>
+    </div>
+  </div>
+  <a class="vote-btn" href="#vote">Je vote pour la suite →</a>
+</section>
+
+<section id="vote">
+  <h2>🗳️ À toi de voter</h2>
+  <p class="desc">30 secondes. On se retrouve à 12h30 pour en parler et désigner les gagnants !</p>
+  <div class="form">
+    <iframe data-tally-src="https://tally.so/embed/M1boEY?alignLeft=1&hideTitle=1&dynamicHeight=1" loading="lazy" title="Vote soirée de départ"></iframe>
+  </div>
+  <p class="desc" style="margin-top:12px;font-size:14px">Le formulaire ne s'affiche pas ? <a href="https://tally.so/r/M1boEY" style="color:var(--accent)">Ouvre-le ici</a></p>
+</section>
+
+<footer>
+  <div class="collab">
+    <img src="spote.png" alt="Logo Spote">
+    <span class="spote">Spote</span>
+    <span class="x">×</span>
+    <span class="upfast">Up<i>fast</i></span>
+  </div>
+  <p>Les lieux qui vous ont été proposés ont été calculés par Spote 📍</p>
+</footer>
+
+</div>
+<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script>
+  // Repli si le script Tally ne charge pas : on affiche l'iframe directement
+  setTimeout(function(){document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(function(f){f.src=f.dataset.tallySrc})},2500);
+</script>
+</body>
+</html>
